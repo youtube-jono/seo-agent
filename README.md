@@ -2,6 +2,8 @@
 
 Rank a business on Google with Claude Code. Seven commands, one repo, free.
 
+Want the walkthrough, more free blueprints and the prompts from my other videos? Join the [free Automatable community](https://jonocatliff.com/skool-free/github/seo-agent).
+
 ```
 git clone https://github.com/youtube-jono/seo-agent.git
 cd seo-agent
@@ -34,5 +36,5 @@ There is no setup step. Each command asks for exactly what it needs, the first t
 
 This is the free blueprint, frozen at the video. The living version adds the context layer (every page sounds like you, not like AI), Google Business Profile setup, the review machine, internal linking, the client proposal, the batch builder, and everything that ships after this video - 16 commands and counting.
 
-Free community and every free blueprint: https://www.skool.com/automatable-free/about
-Paid community, 7-day trial: https://www.skool.com/automatable/about
+Free community and every free blueprint: https://jonocatliff.com/skool-free/github/seo-agent
+Paid community, 7-day trial: https://jonocatliff.com/skool/github/seo-agent
